@@ -1,0 +1,48 @@
+.ui-button {
+  padding: 8px 12px;
+  border: 1px solid #333;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+.ui-card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+.ui-navbar {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  font-weight: bold;
+}
+
+.ui-sidebar {
+  width: 200px;
+  border-right: 1px solid #ccc;
+  padding: 10px;
+}
+
+.ui-input {
+  padding: 6px;
+  border: 1px solid #aaa;
+}
+
+.ui-modal {
+  border: 1px solid #333;
+  padding: 12px;
+  background: #fff;
+}
+.ui-button {
+  padding: 8px 14px;
+  background: #111827;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.ui-button:hover {
+  background: #1f2933;
+}
+

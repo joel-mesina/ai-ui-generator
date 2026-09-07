@@ -31,7 +31,7 @@ export async function POST(req: Request) {
     }
 
     const completion = await groq.chat.completions.create({
-      model: "llama-3.1-8b-instant",
+      model: "openai/gpt-oss-20b",
       messages: [
         { role: "system", content: PLANNER_PROMPT },
         { role: "user", content: prompt },
@@ -46,7 +46,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Invalid component in plan" }, { status: 400 });
     }
 
-    return NextResponse.json(plan);
+    return NextResponse.json({ plan });
   } catch (err) {
     console.error("Planner API error:", err);
     return NextResponse.json({ error: "Planner failed" }, { status: 500 });
